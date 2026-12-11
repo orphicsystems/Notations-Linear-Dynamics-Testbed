@@ -1,4 +1,4 @@
-# Notations Linear Dynamics
+# System Identification Engine
 
 **Fit candidate linear dynamics from observed trajectories and inspect rank, residuals and holdout error.**
 
